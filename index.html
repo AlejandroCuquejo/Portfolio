@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alejandro Cabañas - Frontend Developer React/Angular</title>
+    <meta name="description"
+        content="Desarrollador Frontend con 3 años de experiencia en React, Angular. Especializado en crear interfaces modernas y funcionales.">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Alejandro Cabañas - Frontend Developer">
+    <meta property="og:description" content="Desarrollador Frontend especializado en React y Angular">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://alejandrocabanas.dev">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/primeicons@7.0.0/primeicons.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#home" class="logo"></a><!-- AC - Boton inico -->
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <button class="theme-toggle" onclick="toggleTheme()" aria-label="Cambiar tema">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5" />
+                    <path
+                        d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Modern Hero Section -->
+    <section id="home" class="hero">
+        <!-- Floating Elements -->
+        <div class="floating-elements">
+            <!-- LOGOS DE TU STACK -->
+            <i class="floating-element devicon-react-original"></i>
+            <i class="floating-element devicon-angularjs-plain"></i>
+            <i class="floating-element devicon-typescript-plain"></i>
+            <i class="floating-element devicon-javascript-plain"></i>
+            <i class="floating-element devicon-tailwindcss-plain"></i>
+            <i class="floating-element devicon-nextjs-original"></i>
+            <i class="floating-element devicon-expo-plain"></i>
+            <i class="floating-element devicon-postgresql-plain"></i>
+            <i class="floating-element devicon-spring-plain"></i>
+            <!-- <i class="floating-element devicon-dot-net-plain"></i> -->
+            <i class="floating-element devicon-csharp-plain"></i>
+            <i class="floating-element devicon-bootstrap-plain"></i>
+            <i class="floating-element devicon-git-plain"></i>
+            <i class="floating-element devicon-github-original"></i>
+            <!-- PUEDES AÑADIR MÁS: https://devicon.dev -->
+        </div>
+
+
+        <div class="container">
+            <div class="hero-content">
+                <!-- Status Badge -->
+                <div class="hero-badge">
+                    Disponible para proyectos
+                </div>
+
+                <!-- Main Title -->
+                <h1 class="hero-title">Alejandro Cabañas</h1>
+
+                <!-- Subtitle with Code Style -->
+                <p class="hero-subtitle">Frontend Developer React/Angular</p>
+
+                <!-- Description -->
+                <p class="hero-description">
+                    Desarrollador Frontend con 3+ años de experiencia creando interfaces modernas y funcionales.
+                    Especializado en React, Angular y TypeScript para construir experiencias web excepcionales.
+                </p>
+
+                <!-- Call to Action -->
+                <div class="hero-cta">
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-hero-primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                            </svg>
+                            Ver mis proyectos
+                        </a>
+                        <a href="#contact" class="btn btn-hero-secondary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                            Contactar
+                        </a>
+                    </div>
+
+                    <!-- Tech Stack Pills -->
+                    <div class="hero-tech-stack">
+                        <span class="tech-pill">React</span>
+                        <span class="tech-pill">Angular</span>
+                        <span class="tech-pill">TypeScript</span>
+                        <span class="tech-pill">JavaScript</span>
+                        <span class="tech-pill">Next.js</span>
+                        <!--  <span class="tech-pill">Node.js</span> -->
+                        <span class="tech-pill">PostgreSQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <!--       <div class="scroll-indicator">
+            <span>Scroll para explorar</span>
+            <div class="scroll-arrow">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 13l3 3 3-3" />
+                    <path d="M7 6l3 3 3-3" />
+                </svg>
+            </div>
+        </div> -->
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Proyectos Destacados</h2>
+            <div class="projects-grid">
+                <!-- DocuSafe Project -->
+                <div class="card project-card fade-in">
+                    <div class="project-image">
+                        <img src="https://santodomingo.docusafe.excelsis.com.py/assets/layout/images/icono.svg"
+                            alt="DocuSafe.js" />
+                    </div>
+                    <h3 class="project-title">DocuSafe</h3>
+                    <p class="project-description">
+                        Sistema de gestión de facturas electrónicas y otros tipos de documentos
+                        Una plataforma de integración y administración de facturas y documentos electrónicos, diseñada
+                        para operar como intermediario entre la empresa emisora y el SIFEN.
+
+                        Procesa, genera y transmite documentos electrónicos cumpliendo las normativas establecidas por
+                        la SET.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Angular 15</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">PrimeNG</span>
+                        <span class="tech-tag">JasperReport</span>
+                        <span class="tech-tag">Figma</span>
+                    </div>
+                    <div class="project-links">
+                        <!--  <a href="#" class="btn btn-secondary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                            Ver código
+                        </a> -->
+                        <button class="btn btn-primary project-view-more" onclick="openModal('docusafe')">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                            Ver más
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mitic -->
+                <div class="card project-card fade-in">
+                    <div class="project-image">
+                        <div class="project-image">
+                            <img src="https://i.ibb.co/LDWDG2tk/mitic.png" alt="Mitic.js" />
+                        </div>
+                    </div>
+                    <h3 class="project-title">MITIC</h3>
+                    <p class="project-description">
+                        Este proyecto busca modernizar la administración pública paraguaya. Provee servicios de Software
+                        Factory de Interoperabilidad para fortalecer el Gobierno Electrónico. Su objetivo es optimizar
+                        procesos, desarrollar sistemas y asegurar la comunicación fluida entre instituciones, mejorando
+                        así la interacción entre ciudadanos y el Estado.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Angular 15</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">PrimeNG</span>
+                        <span class="tech-tag">JasperReport</span>
+                        <span class="tech-tag">Figma</span>
+                    </div>
+                    <div class="project-links">
+                        <!--  <a href="#" class="btn btn-secondary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                            Ver código
+                        </a> -->
+                        <button class="btn btn-primary project-view-more" onclick="openModal('mitic')">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                            Ver más
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Corte suprema de justica-->
+                <div class="card project-card fade-in">
+                    <div class="project-image">
+                        <div class="project-image">
+                            <img src="https://i.ibb.co/xtxQ2J7r/cjs.png" alt="DocuSafe.js" />
+                        </div>
+                    </div>
+                    <h3 class="project-title">CSJ</h3>
+                    <p class="project-description">
+                        Proyecto de Modernización del Sistema Integrado de la Corte Suprema
+                        de Justicia, orientado a optimizar la gestión administrativa de la
+                        institución. Esta iniciativa busca actualizar los procesos internos mediante la incorporación de
+                        herramientas tecnológicas, garantizando mayor transparencia, ofreciendo eficiencia y
+                        fortaleciendo el control.
+                    </p>
+                    <div class="project-tech">
+
+                        <span class="tech-tag">React 18</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Material-UI</span>
+                        <span class="tech-tag">JasperReport</span>
+                        <span class="tech-tag">Figma</span>
+                        <span class="tech-tag">REST APIs</span>
+                    </div>
+                    <div class="project-links">
+                        <!--                <a href="#" class="btn btn-secondary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                            Ver código
+                        </a> -->
+                        <button class="btn btn-primary project-view-more" onclick="openModal('cjs')">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                            Ver más
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sistema CRM -->
+                <div class="card project-card fade-in">
+                    <div class="project-image">
+                        <div class="project-image">
+                            <img src="https://i.ibb.co/7tyb7LSX/dls.png" alt="CRM.js" />
+                        </div>
+                    </div>
+                    <h3 class="project-title">Sistema CRM</h3>
+                    <p class="project-description">
+                        Ecosistema CRM de DLS Technology para captar leads, gestionar clientes y acelerar ventas.
+                        Centraliza contactos, oportunidades y tareas; integra WhatsApp y formularios web; ofrece
+                        tableros en tiempo real y reportes exportables; funciona 100% web, seguro y responsive, ideal
+                        para equipos comerciales. Con calendario y trazabilidad de facturación.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">MUI</span>
+                        <span class="tech-tag">GitLab</span>
+                    </div>
+                    <div class="project-links">
+                        <!-- <a href="#" class="btn btn-secondary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                <polyline points="15,3 21,3 21,9" />
+                                <line x1="10" y1="14" x2="21" y2="3" />
+                            </svg>
+                            Sitio en vivo
+                        </a>
+                        <a href="#" class="btn btn-secondary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                            Ver código
+                        </a> -->
+                        <button class="btn btn-primary project-view-more" onclick="openModal('crm')">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                            Ver más
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sistema CRM - Modernización  -->
+                <div class="card project-card fade-in">
+                    <div class="project-image">
+                        <div class="project-image">
+                            <img src="https://i.ibb.co/7tyb7LSX/dls.png" alt="CRMMOD.js" />
+                        </div>
+                    </div>
+                    <h3 class="project-title">CRM - Modernización </h3>
+                    <p class="project-description">
+                        Estamos modernizando el CRM de DLS Technology: plataforma web para captar leads, gestionar
+                        clientes y acelerar ventas. Centraliza contactos, oportunidades y tareas; integra WhatsApp y
+                        formularios; añade tableros en tiempo real y reportes. Nueva interfaz, seguridad reforzada y
+                        módulos escalables, sin interrumpir la operación diaria hoy.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">Tailwind</span>
+                        <span class="tech-tag">HeroUI</span>
+                        <span class="tech-tag">GitLab</span>
+                    </div>
+                    <div class="project-links">
+                        <!-- <a href="#" class="btn btn-secondary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                <polyline points="15,3 21,3 21,9" />
+                                <line x1="10" y1="14" x2="21" y2="3" />
+                            </svg>
+                            Sitio en vivo
+                        </a>
+                        <a href="#" class="btn btn-secondary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                            Ver código
+                        </a> -->
+                        <button class="btn btn-primary project-view-more" onclick="openModal('crmmod')">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                            Ver más
+                        </button>
+                    </div>
+                </div>
+
+
+                <!-- Metacritic App -->
+                <!-- <div class="card project-card fade-in">
+                    <div class="project-image">
+                        📱
+                    </div>
+                    <h3 class="project-title">Metacritic App Móvil</h3>
+                    <p class="project-description">
+                        Aplicación móvil desarrollada con React Native y backend en C#/.NET.
+                        Consulta de reseñas y calificaciones de videojuegos con interfaz nativa y base de datos
+                        PostgreSQL.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">Expo</span>
+                        <span class="tech-tag">C#</span>
+                        <span class="tech-tag">.NET</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn btn-secondary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                            Ver código
+                        </a>
+                        <button class="btn btn-primary project-view-more" onclick="openModal('metacritic')">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                            Ver más
+                        </button>
+                    </div>
+                </div> -->
+
+                <!-- SG-V Project -->
+                <!-- <div class="card project-card fade-in">
+                    <div class="project-image">
+                        ⚙️
+                    </div>
+                    <h3 class="project-title">SG-V Sistema de Gestión</h3>
+                    <p class="project-description">
+                        Sistema full-stack de gestión empresarial con frontend en Angular/React y backend en Spring
+                        Boot/C#.NET.
+                        Arquitectura robusta con patrones de diseño y autenticación JWT.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Angular</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Spring Boot</span>
+                        <span class="tech-tag">C#/.NET</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn btn-secondary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                <polyline points="15,3 21,3 21,9" />
+                                <line x1="10" y1="14" x2="21" y2="3" />
+                            </svg>
+                            Sitio en vivo
+                        </a>
+                        <a href="#" class="btn btn-secondary">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                            </svg>
+                            Ver código
+                        </a>
+                        <button class="btn btn-primary project-view-more" onclick="openModal('sgv')">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                            Ver más
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div> -->
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Sobre mí</h2>
+            <div class="about-content fade-in">
+                <div class="about-image">
+                    <img src="image/1748818316921.jpeg" alt="Sobre mí" />
+                </div>
+
+                <div class="about-text">
+                    <p>
+                        Soy desarrollador Frontend con más de 3 años de experiencia en el desarrollo de
+                        aplicaciones web modernas.
+                        Actualmente curso el último año de la carrera de Ingeniería Informática Informática en la
+                        Universidad Americana, trabajé
+                        en proyectos como la
+                        Corte Suprema de Justicia, Ministerio de Tecnologías de la Información y Comunicación
+                        desarrollando sistemas críticos para la administración pública.
+                    </p>
+                    <p>
+                        Mi experiencia abarca desde el desarrollo de interfaces de usuario intuitivas hasta la
+                        integración con APIs complejas.
+                        He trabajado en proyectos gubernamentales a gran escala, sistemas de gestión empresarial y
+                        aplicaciones móviles,
+                        siempre enfocándome en crear soluciones eficientes y escalables.
+                    </p>
+                    <p>
+                        Me especializo en tecnologías modernas como React, Angular y TypeScript, y tengo experiencia en
+                        desarrollo full-stack
+                        con Spring Boot y .NET. Disfruto trabajando en equipo, aplicando metodologías ágiles y
+                        manteniéndome actualizado
+                        con las últimas tendencias en desarrollo web.
+                    </p>
+                </div>
+            </div>
+
+            <div class="skills-grid fade-in">
+                <div class="skill-item">
+                    <i class="devicon-react-original colored skill-icon"></i>
+                    <span class="skill-name">React</span>
+                </div>
+                <div class="skill-item">
+                    <i class="devicon-react-original colored skill-icon"></i>
+                    <span class="skill-name">React Native</span>
+                </div>
+
+                <div class="skill-item">
+                    <i class="devicon-angularjs-plain colored skill-icon"></i>
+                    <span class="skill-name">Angular</span>
+                </div>
+
+                <div class="skill-item">
+                    <i class="devicon-typescript-plain colored skill-icon"></i>
+                    <span class="skill-name">TypeScript</span>
+                </div>
+
+                <div class="skill-item">
+                    <i class="devicon-javascript-plain colored skill-icon"></i>
+                    <span class="skill-name">JavaScript</span>
+                </div>
+
+                <!-- Tailwind CSS -->
+                <div class="skill-item">
+                    <i class="devicon-tailwindcss-plain colored skill-icon"></i>
+                    <span class="skill-name">Tailwind</span>
+                </div>
+
+                <div class="skill-item">
+                    <img src="https://i.ibb.co/cSPJS0Mf/isotipo.png" alt="JasperReport" class="skill-icon" />
+                    <span class="skill-name">HeroUI</span>
+                </div>
+
+                <!-- Material-UI / MUI -->
+                <div class="skill-item">
+                    <i class="devicon-materialui-plain colored skill-icon"></i>
+                    <span class="skill-name">MUI</span>
+                </div>
+
+                <!-- PrimeNG (no está en Devicon, usamos logo SVG) -->
+                <div class="skill-item">
+                    <img src="https://www.primefaces.org/presskit/primeng-logo.svg" alt="JasperReport"
+                        class="skill-icon" />
+                    <span class="skill-name">PrimeNG</span>
+                </div>
+
+                <!-- Figma -->
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma"
+                        class="skill-icon" />
+                    <span class="skill-name">Figma</span>
+                </div>
+                <!-- Expo -->
+                <div class="skill-item">
+                    <!-- <i class="devicon-expo-original skill-icon"></i> -->
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg"
+                        alt="Figma" class="skill-icon" />
+                    <span class="skill-name">Expo</span>
+                </div>
+
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg"
+                        alt="Next.js" class="skill-icon nextjs-icon" />
+                    <span class="skill-name">Next.js</span>
+                </div>
+
+                <!--  <div class="skill-item">
+                    <i class="devicon-nodejs-plain colored skill-icon"></i>
+                    <span class="skill-name">Node.js</span>
+                </div> -->
+
+                <div class="skill-item">
+                    <i class="devicon-spring-plain colored skill-icon"></i>
+                    <span class="skill-name">Spring Boot</span>
+                </div>
+
+                <!-- C# / .NET -->
+                <div class="skill-item">
+                    <i class="devicon-dotnetcore-plain colored skill-icon"></i>
+                    <span class="skill-name">C# / .NET</span>
+                </div>
+
+
+                <!-- JasperReport -->
+                <div class="skill-item">
+                    <img src="https://i.ibb.co/ycs5122n/jaspersoft-studio.png" alt="JasperReport" class="skill-icon"
+                        width="48" height="48" />
+                    <span class="skill-name">JasperReport</span>
+                </div>
+
+                <!-- DBeaver -->
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dbeaver/dbeaver-original.svg"
+                        alt="DBeaver" class="skill-icon" />
+                    <span class="skill-name">DBeaver</span>
+                </div>
+                <div class="skill-item">
+                    <i class="devicon-postgresql-plain colored skill-icon"></i>
+                    <span class="skill-name">PostgreSQL</span>
+                </div>
+
+                <!-- Docker -->
+                <div class="skill-item">
+                    <i class="devicon-docker-plain colored skill-icon"></i>
+                    <span class="skill-name">Docker</span>
+                </div>
+
+                <!-- Git  -->
+                <div class="skill-item">
+                    <i class="devicon-git-plain colored skill-icon"></i>
+                    <span class="skill-name">Git</span>
+                </div>
+
+                <!-- GitLab  -->
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg"
+                        alt="DBeaver" class="skill-icon" />
+                    <span class="skill-name">GitLab</span>
+                </div>
+
+                <!-- bitbucket  -->
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bitbucket/bitbucket-original.svg"
+                        alt="bitbucket" class="skill-icon" />
+                    <span class="skill-name">Bitbucket</span>
+                </div>
+
+                <!-- Jira  -->
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg"
+                        alt="Git" class="skill-icon" />
+                    <span class="skill-name">Jira</span>
+                </div>
+
+                <!-- vscode  -->
+                <!--      <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                        alt="Git" class="skill-icon" />
+                    <span class="skill-name">Visual code</span>
+                </div> -->
+
+                <!-- vscode  -->
+                <!--    <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg"
+                        alt="Git" class="skill-icon" />
+                    <span class="skill-name">Visual studio code</span>
+                </div> -->
+
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Contacto</h2>
+            <div class="contact-content fade-in">
+                <p style="color: var(--text-secondary); margin-bottom: var(--space-2xl); font-size: 1.125rem;">
+                    ¿Tienes un proyecto en mente? Me encantaría escuchar sobre él y ver cómo puedo ayudarte a hacerlo
+                    realidad.
+                </p>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        <h3 class="contact-title">Email</h3>
+                        <p class="contact-value">
+                            <a href="mailto:alejandro.cuquejo362@gmail.com">alejandro.cuquejo362@gmail.com</a>
+                        </p>
+                    </div>
+
+                    <div class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect x="2" y="9" width="4" height="12" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                        <h3 class="contact-title">LinkedIn</h3>
+                        <p class="contact-value">
+                            <a href="https://www.linkedin.com/in/alejandro-gabriel-caba%C3%B1as-cuquejo-42a8ba271/"
+                                target="_blank" rel="noopener noreferrer">
+                                /in/AlejandroCuquejo
+                            </a>
+                        </p>
+                    </div>
+
+                    <!--     <div class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                        </svg>
+                        <h3 class="contact-title">GitHub</h3>
+                        <p class="contact-value">
+                            <a href="https://github.com/AlejandroCuquejo" target="_blank" rel="noopener noreferrer">
+                                /AlejandroCuquejo
+                            </a>
+                        </p>
+                    </div> -->
+
+                    <!--           <div class="contact-item">
+                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                        <h3 class="contact-title">Teléfono</h3>
+                        <p class="contact-value">
+                            <a href="tel:+5950985362116">+595 0985-362-116</a>
+                        </p>
+                    </div> -->
+                </div>
+
+                <!--  <div style="margin-top: var(--space-2xl);">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=alejandro.cuquejo362@gmail.com&su=Consulta%20desde%20portafolio&body=Hola%20Alejandro%2C%0A..."
+                        target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                        Enviar mensaje
+                    </a>
+                </div> -->
+                <div style="margin-top: var(--space-2xl);">
+                    <a href="./docs/Alejandro%20Caba%C3%B1as.pdf" class="btn btn-primary"
+                        download="Alejandro-Cabanas-CV.pdf" aria-label="Descargar CV en PDF">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" style="margin-right:.5rem;">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="7 10 12 15 17 10" />
+                            <line x1="12" y1="15" x2="12" y2="3" />
+                        </svg>
+                        Descargar CV
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="#home">Inicio</a>
+                    <a href="#projects">Proyectos</a>
+                    <a href="#about">Sobre mí</a>
+                    <a href="#contact">Contacto</a>
+                </div>
+                <p>&copy; 2025 Alejandro Cabañas. Todos los derechos reservados.</p>
+                <!--   <p style="margin-top: var(--space-sm); font-size: 0.875rem;">
+                    Desarrollado con ❤️ en Asunción, Paraguay
+                </p> -->
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" onclick="scrollToTop()" aria-label="Volver arriba">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 15l-6-6-6 6" />
+        </svg>
+    </button>
+
+    <!-- Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle" class="modal-title"></h3>
+                <button class="modal-close" onclick="closeModal()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18" />
+                        <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="carousel-container">
+                    <div class="carousel-wrapper">
+                        <div id="carouselTrack" class="carousel-track"></div>
+                        <button class="carousel-nav prev" onclick="prevSlide()">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="15,18 9,12 15,6" />
+                            </svg>
+                        </button>
+                        <button class="carousel-nav next" onclick="nextSlide()">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="9,18 15,12 9,6" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div id="carouselIndicators" class="carousel-indicators"></div>
+                </div>
+
+                <div id="modalDescription" class="modal-description"></div>
+
+                <div class="modal-section">
+                    <h4 class="modal-section-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="16 18 22 12 16 6" />
+                            <polyline points="8 6 2 12 8 18" />
+                        </svg>
+                        Tecnologías Utilizadas
+                    </h4>
+                    <div id="modalTechnologies" class="tech-grid"></div>
+                </div>
+
+                <div class="modal-section" id="responsibilitiesSection">
+                    <h4 class="modal-section-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M9 12l2 2 4-4"></path>
+                            <path d="M20 12a8 8 0 1 1-16 0 8 8 0 0 1 16 0"></path>
+                        </svg>
+                        Responsabilidades en el Proyecto
+                    </h4>
+                    <ul id="modalResponsibilities" class="modal-features"></ul>
+                </div>
+
+                <div class="modal-section">
+                    <h4 class="modal-section-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M9 11H5a2 2 0 0 0-2 2v3c0 1.1.9 2 2 2h4m6-6h4a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-4m-6 0a2 2 0 0 0-2-2v-3a2 2 0 0 0 2-2m6 0a2 2 0 0 1 2-2v-3a2 2 0 0 1-2-2" />
+                        </svg>
+                        Características Principales
+                    </h4>
+                    <ul id="modalFeatures" class="modal-features"></ul>
+                </div>
+
+                <div class="modal-section">
+                    <h4 class="modal-section-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M3 3v18h18" />
+                            <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3" />
+                        </svg>
+                        Métricas del Proyecto
+                    </h4>
+                    <div id="modalMetrics" class="modal-metrics"></div>
+                </div>
+
+                <div class="modal-section">
+                    <!--  <h4 class="modal-section-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                        </svg>
+                        Enlaces
+                    </h4> -->
+                    <div id="modalLinks" class="modal-links"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>
